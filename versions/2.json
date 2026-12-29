@@ -1,0 +1,852 @@
+{
+  "schemaVersion": 1,
+  "version": 2,
+  "publishedAt": "2026-12-29",
+  "cards": [
+    {
+      "id": "chase-sapphire-reserve",
+      "name": "Chase Sapphire Reserve",
+      "issuer": "Chase",
+      "benefits": [
+        {
+          "id": "travel",
+          "name": "Travel credit",
+          "description": "Eligible travel purchases; statement-cycle boundary can differ from open-date anniversary. Confirm exact reset in account.",
+          "amountMinor": 30000,
+          "unit": "usd",
+          "cycle": "anniversaryYear",
+          "effectiveFrom": "2026-12-25",
+          "sourceURL": "https://creditcards.chase.com/rewards-credit-cards/sapphire/reserve",
+          "verifiedAt": "2026-12-25",
+          "effectiveFromIsReviewDate": true
+        },
+        {
+          "id": "edit",
+          "name": "The Edit hotel credit",
+          "description": "Up to $250 per eligible prepaid two-night booking; aggregate annual maximum.",
+          "amountMinor": 50000,
+          "unit": "usd",
+          "cycle": "calendarYear",
+          "effectiveFrom": "2026-01-01",
+          "sourceURL": "https://creditcards.chase.com/rewards-credit-cards/sapphire/reserve",
+          "verifiedAt": "2026-12-25"
+        },
+        {
+          "id": "select-hotels",
+          "name": "Select Chase Travel hotel credit",
+          "description": "2026-only credit for eligible prepaid two-night stays with selected hotel groups through Chase Travel. Confirm in your Chase benefits dashboard.",
+          "amountMinor": 25000,
+          "unit": "usd",
+          "cycle": "calendarYear",
+          "effectiveFrom": "2026-01-01",
+          "sourceURL": "https://www.chase.com/sapphire-cards/personal/reserve",
+          "verifiedAt": "2026-12-29",
+          "effectiveUntil": "2026-12-31"
+        },
+        {
+          "id": "dining",
+          "name": "Exclusive Tables dining credit",
+          "description": "Eligible restaurants in the Sapphire Reserve Exclusive Tables program on OpenTable.",
+          "amountMinor": 15000,
+          "unit": "usd",
+          "cycle": "semiannual",
+          "effectiveFrom": "2026-12-25",
+          "sourceURL": "https://creditcards.chase.com/rewards-credit-cards/sapphire/reserve",
+          "verifiedAt": "2026-12-25",
+          "effectiveFromIsReviewDate": true
+        },
+        {
+          "id": "stubhub",
+          "name": "StubHub / viagogo credit",
+          "description": "Activate first; eligible purchases from StubHub or viagogo.",
+          "amountMinor": 15000,
+          "unit": "usd",
+          "cycle": "semiannual",
+          "effectiveFrom": "2026-12-25",
+          "sourceURL": "https://creditcards.chase.com/rewards-credit-cards/sapphire/reserve",
+          "verifiedAt": "2026-12-25",
+          "effectiveUntil": "2027-12-31",
+          "effectiveFromIsReviewDate": true
+        },
+        {
+          "id": "lyft",
+          "name": "Lyft ride credit",
+          "description": "Monthly app credit for eligible Lyft rides; add qualifying card.",
+          "amountMinor": 1000,
+          "unit": "usd",
+          "cycle": "monthly",
+          "effectiveFrom": "2026-12-25",
+          "sourceURL": "https://creditcards.chase.com/rewards-credit-cards/sapphire/reserve",
+          "verifiedAt": "2026-12-25",
+          "effectiveUntil": "2027-09-30",
+          "effectiveFromIsReviewDate": true
+        },
+        {
+          "id": "peloton",
+          "name": "Peloton membership credit",
+          "description": "Activation required; eligible subscriptions only.",
+          "amountMinor": 1000,
+          "unit": "usd",
+          "cycle": "monthly",
+          "effectiveFrom": "2026-12-25",
+          "sourceURL": "https://creditcards.chase.com/rewards-credit-cards/sapphire/reserve",
+          "verifiedAt": "2026-12-25",
+          "effectiveUntil": "2027-12-31",
+          "effectiveFromIsReviewDate": true
+        },
+        {
+          "id": "doordash-any",
+          "name": "DoorDash general promo",
+          "description": "Requires active Chase DashPass; one eligible order each month, unused value forfeited.",
+          "amountMinor": 1500,
+          "unit": "usd",
+          "cycle": "monthly",
+          "effectiveFrom": "2026-12-25",
+          "sourceURL": "https://creditcards.chase.com/rewards-credit-cards/sapphire/reserve",
+          "verifiedAt": "2026-12-25",
+          "effectiveUntil": "2029-12-31",
+          "effectiveFromIsReviewDate": true
+        },
+        {
+          "id": "doordash-nonrestaurant-1",
+          "name": "DoorDash non-restaurant promo 1",
+          "description": "Requires active Chase DashPass; grocery or other eligible non-restaurant order. Separate order from second promotion.",
+          "amountMinor": 1000,
+          "unit": "usd",
+          "cycle": "monthly",
+          "effectiveFrom": "2026-12-25",
+          "sourceURL": "https://creditcards.chase.com/rewards-credit-cards/sapphire/reserve",
+          "verifiedAt": "2026-12-25",
+          "effectiveUntil": "2029-12-31",
+          "effectiveFromIsReviewDate": true
+        },
+        {
+          "id": "doordash-nonrestaurant-2",
+          "name": "DoorDash non-restaurant promo 2",
+          "description": "Requires active Chase DashPass; second eligible non-restaurant order.",
+          "amountMinor": 1000,
+          "unit": "usd",
+          "cycle": "monthly",
+          "effectiveFrom": "2026-12-25",
+          "sourceURL": "https://creditcards.chase.com/rewards-credit-cards/sapphire/reserve",
+          "verifiedAt": "2026-12-25",
+          "effectiveUntil": "2029-12-31",
+          "effectiveFromIsReviewDate": true
+        }
+      ]
+    },
+    {
+      "id": "amex-platinum",
+      "name": "Amex Platinum (Personal)",
+      "issuer": "American Express",
+      "benefits": [
+        {
+          "id": "lodging",
+          "name": "Lodging credit",
+          "description": "Eligible prepaid FHR, Hotel Collection and Airbnb Luxe stays through Amex Travel; Hotel Collection and Luxe require two nights. Luxe requires linked Airbnb account.",
+          "amountMinor": 30000,
+          "unit": "usd",
+          "cycle": "semiannual",
+          "effectiveFrom": "2026-12-25",
+          "sourceURL": "https://www.americanexpress.com/en-us/travel/programs-and-benefits/terms-and-conditions/",
+          "verifiedAt": "2026-12-25",
+          "effectiveUntil": "2026-12-31",
+          "effectiveFromIsReviewDate": true
+        },
+        {
+          "id": "lodging",
+          "name": "Lodging credit",
+          "description": "Eligible prepaid FHR, Hotel Collection or Airbnb Luxe bookings through Amex Travel, all with a two-night minimum. Luxe requires linked Airbnb account.",
+          "amountMinor": 30000,
+          "unit": "usd",
+          "cycle": "semiannual",
+          "effectiveFrom": "2027-01-01",
+          "sourceURL": "https://www.americanexpress.com/en-us/travel/programs-and-benefits/terms-and-conditions/",
+          "verifiedAt": "2026-12-25"
+        },
+        {
+          "id": "airline-fee",
+          "name": "Airline incidental fees",
+          "description": "Select one qualifying airline. Eligible separately charged incidental fees only, not ordinary airfare. If already selected, change it once each January. The Basic and Additional Cards on one account share the annual cap.",
+          "amountMinor": 20000,
+          "unit": "usd",
+          "cycle": "calendarYear",
+          "effectiveFrom": "2026-12-25",
+          "sourceURL": "https://www.americanexpress.com/us/credit-cards/card/platinum/",
+          "verifiedAt": "2026-12-29",
+          "effectiveFromIsReviewDate": true
+        },
+        {
+          "id": "clear",
+          "name": "CLEAR+ membership",
+          "description": "Eligible CLEAR+ membership charges; taxes and fees excluded; auto-renews.",
+          "amountMinor": 21900,
+          "unit": "usd",
+          "cycle": "calendarYear",
+          "effectiveFrom": "2026-12-25",
+          "sourceURL": "https://www.americanexpress.com/us/credit-cards/card/platinum/",
+          "verifiedAt": "2026-12-25",
+          "effectiveFromIsReviewDate": true
+        },
+        {
+          "id": "airbnb-experiences",
+          "name": "Airbnb Experiences credit",
+          "description": "Conditional: confirmed prepaid Airbnb Luxe booking through Amex Travel this year unlocks eligible experiences purchased directly from Airbnb through December 31. Check unlock status first.",
+          "amountMinor": 25000,
+          "unit": "usd",
+          "cycle": "calendarYear",
+          "effectiveFrom": "2026-12-25",
+          "sourceURL": "https://www.americanexpress.com/en-us/travel/programs-and-benefits/terms-and-conditions/",
+          "verifiedAt": "2026-12-25",
+          "effectiveFromIsReviewDate": true
+        },
+        {
+          "id": "uber",
+          "name": "Uber Cash",
+          "description": "Add Platinum to Uber; use an Amex payment method for eligible U.S. rides/orders. December allotment $35.",
+          "amountMinor": 1500,
+          "unit": "usd",
+          "cycle": "monthly",
+          "effectiveFrom": "2026-12-25",
+          "sourceURL": "https://www.americanexpress.com/us/credit-cards/card/platinum/",
+          "verifiedAt": "2026-12-25",
+          "monthAmountsMinor": {
+            "12": 3500
+          },
+          "effectiveFromIsReviewDate": true
+        },
+        {
+          "id": "uber-one",
+          "name": "Uber One membership credit",
+          "description": "Eligible auto-renewing Uber One membership, paid with the card.",
+          "amountMinor": 12000,
+          "unit": "usd",
+          "cycle": "calendarYear",
+          "effectiveFrom": "2026-12-25",
+          "sourceURL": "https://www.americanexpress.com/us/credit-cards/card/platinum/",
+          "verifiedAt": "2026-12-25",
+          "effectiveFromIsReviewDate": true
+        },
+        {
+          "id": "resy",
+          "name": "Resy dining credit",
+          "description": "Enroll first; qualifying U.S. Resy restaurants and eligible purchases.",
+          "amountMinor": 10000,
+          "unit": "usd",
+          "cycle": "quarterly",
+          "effectiveFrom": "2026-12-25",
+          "sourceURL": "https://www.americanexpress.com/us/credit-cards/card/platinum/",
+          "verifiedAt": "2026-12-25",
+          "effectiveFromIsReviewDate": true
+        },
+        {
+          "id": "digital",
+          "name": "Digital entertainment credit",
+          "description": "Enroll first; eligible subscriptions directly with participating providers.",
+          "amountMinor": 2500,
+          "unit": "usd",
+          "cycle": "monthly",
+          "effectiveFrom": "2026-12-25",
+          "sourceURL": "https://www.americanexpress.com/us/credit-cards/card/platinum/",
+          "verifiedAt": "2026-12-25",
+          "effectiveFromIsReviewDate": true
+        },
+        {
+          "id": "lululemon",
+          "name": "lululemon credit",
+          "description": "Enroll first; eligible U.S. lululemon retail (not outlets) or lululemon.com purchases.",
+          "amountMinor": 7500,
+          "unit": "usd",
+          "cycle": "quarterly",
+          "effectiveFrom": "2026-12-25",
+          "sourceURL": "https://www.americanexpress.com/us/credit-cards/card/platinum/",
+          "verifiedAt": "2026-12-25",
+          "effectiveFromIsReviewDate": true
+        },
+        {
+          "id": "walmart",
+          "name": "Walmart+ membership credit",
+          "description": "One eligible monthly Walmart+ subscription; qualifying taxes may also be reimbursed, not represented in tracked amount.",
+          "amountMinor": 1295,
+          "unit": "usd",
+          "cycle": "monthly",
+          "effectiveFrom": "2026-12-25",
+          "sourceURL": "https://www.americanexpress.com/us/credit-cards/card/platinum/",
+          "verifiedAt": "2026-12-25",
+          "effectiveFromIsReviewDate": true
+        },
+        {
+          "id": "oura",
+          "name": "Oura Ring credit",
+          "description": "Enroll first; eligible ring purchased directly from Oura. Membership, accessories and gift cards excluded.",
+          "amountMinor": 20000,
+          "unit": "usd",
+          "cycle": "calendarYear",
+          "effectiveFrom": "2026-12-25",
+          "sourceURL": "https://www.americanexpress.com/us/credit-cards/card/platinum/",
+          "verifiedAt": "2026-12-25",
+          "effectiveFromIsReviewDate": true
+        },
+        {
+          "id": "equinox",
+          "name": "Equinox membership credit",
+          "description": "Enroll first; eligible Equinox club membership or Equinox+ subscription.",
+          "amountMinor": 30000,
+          "unit": "usd",
+          "cycle": "calendarYear",
+          "effectiveFrom": "2026-12-25",
+          "sourceURL": "https://www.americanexpress.com/us/credit-cards/card/platinum/",
+          "verifiedAt": "2026-12-25",
+          "effectiveFromIsReviewDate": true
+        }
+      ]
+    },
+    {
+      "id": "amex-business-platinum",
+      "name": "Amex Platinum (Business)",
+      "issuer": "American Express",
+      "benefits": [
+        {
+          "id": "lodging",
+          "name": "Lodging credit",
+          "description": "Eligible prepaid FHR, Hotel Collection and Airbnb Luxe stays through Amex Travel; Hotel Collection and Luxe require two nights. Luxe requires linked Airbnb account.",
+          "amountMinor": 30000,
+          "unit": "usd",
+          "cycle": "semiannual",
+          "effectiveFrom": "2026-12-25",
+          "sourceURL": "https://www.americanexpress.com/en-us/travel/programs-and-benefits/terms-and-conditions/",
+          "verifiedAt": "2026-12-25",
+          "effectiveUntil": "2026-12-31",
+          "effectiveFromIsReviewDate": true
+        },
+        {
+          "id": "lodging",
+          "name": "Lodging credit",
+          "description": "Eligible prepaid FHR, Hotel Collection or Airbnb Luxe bookings through Amex Travel, all with a two-night minimum. Luxe requires linked Airbnb account.",
+          "amountMinor": 30000,
+          "unit": "usd",
+          "cycle": "semiannual",
+          "effectiveFrom": "2027-01-01",
+          "sourceURL": "https://www.americanexpress.com/en-us/travel/programs-and-benefits/terms-and-conditions/",
+          "verifiedAt": "2026-12-25"
+        },
+        {
+          "id": "airline-fee",
+          "name": "Airline incidental fees",
+          "description": "Select one qualifying airline for both the incidental fee credit and 35% Airline Bonus. Eligible separately charged incidental fees only, not ordinary airfare. Existing selection can change once each January; Additional Cards share the account cap.",
+          "amountMinor": 20000,
+          "unit": "usd",
+          "cycle": "calendarYear",
+          "effectiveFrom": "2026-12-25",
+          "sourceURL": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-platinum-credit-card-amex/",
+          "verifiedAt": "2026-12-29",
+          "effectiveFromIsReviewDate": true
+        },
+        {
+          "id": "clear",
+          "name": "CLEAR+ membership",
+          "description": "Eligible CLEAR+ membership charges; taxes and fees excluded; auto-renews.",
+          "amountMinor": 21900,
+          "unit": "usd",
+          "cycle": "calendarYear",
+          "effectiveFrom": "2026-12-25",
+          "sourceURL": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-platinum-credit-card-amex/",
+          "verifiedAt": "2026-12-25",
+          "effectiveFromIsReviewDate": true
+        },
+        {
+          "id": "airbnb-experiences",
+          "name": "Airbnb Experiences credit",
+          "description": "Conditional: confirmed prepaid Airbnb Luxe booking through Amex Travel this year unlocks eligible experiences purchased directly from Airbnb through December 31. Check unlock status first.",
+          "amountMinor": 25000,
+          "unit": "usd",
+          "cycle": "calendarYear",
+          "effectiveFrom": "2026-12-25",
+          "sourceURL": "https://www.americanexpress.com/en-us/travel/programs-and-benefits/terms-and-conditions/",
+          "verifiedAt": "2026-12-25",
+          "effectiveFromIsReviewDate": true
+        },
+        {
+          "id": "hilton",
+          "name": "Hilton direct purchases credit",
+          "description": "Enroll and wait for confirmation. Eligible purchases directly at Hilton portfolio properties; on-property incidentals must be billed to the room and paid with an eligible Business Platinum Card at checkout. Gift cards excluded.",
+          "amountMinor": 5000,
+          "unit": "usd",
+          "cycle": "quarterly",
+          "effectiveFrom": "2026-12-25",
+          "sourceURL": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-platinum-credit-card-amex/",
+          "verifiedAt": "2026-12-29",
+          "effectiveFromIsReviewDate": true
+        },
+        {
+          "id": "dell",
+          "name": "Dell Technologies credit",
+          "description": "Enroll first; eligible U.S. purchases directly with Dell. Extra $1,000 after $5,000 qualifying spend not included in this base credit.",
+          "amountMinor": 15000,
+          "unit": "usd",
+          "cycle": "calendarYear",
+          "effectiveFrom": "2026-12-25",
+          "sourceURL": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-platinum-credit-card-amex/",
+          "verifiedAt": "2026-12-25",
+          "effectiveFromIsReviewDate": true
+        },
+        {
+          "id": "indeed",
+          "name": "Indeed credit",
+          "description": "Enroll first; eligible Indeed charges.",
+          "amountMinor": 9000,
+          "unit": "usd",
+          "cycle": "quarterly",
+          "effectiveFrom": "2026-12-25",
+          "sourceURL": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-platinum-credit-card-amex/",
+          "verifiedAt": "2026-12-25",
+          "effectiveFromIsReviewDate": true
+        },
+        {
+          "id": "wireless",
+          "name": "Wireless service credit",
+          "description": "Enroll first; eligible wireless telephone service directly from U.S. providers. Effective February 17, 2027 eligibility is limited to select merchants; same monthly cap.",
+          "amountMinor": 1000,
+          "unit": "usd",
+          "cycle": "monthly",
+          "effectiveFrom": "2026-12-25",
+          "sourceURL": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-platinum-credit-card-amex/",
+          "verifiedAt": "2026-12-25",
+          "effectiveFromIsReviewDate": true
+        },
+        {
+          "id": "adobe",
+          "name": "Adobe spend-triggered credit",
+          "description": "Conditional: enroll and spend at least $600 in qualifying U.S. purchases directly with Adobe during the year.",
+          "amountMinor": 25000,
+          "unit": "usd",
+          "cycle": "calendarYear",
+          "effectiveFrom": "2026-12-25",
+          "sourceURL": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-platinum-credit-card-amex/",
+          "verifiedAt": "2026-12-25",
+          "effectiveFromIsReviewDate": true
+        },
+        {
+          "id": "chatgpt-business",
+          "name": "ChatGPT Business credit",
+          "description": "Enroll first; qualifying U.S. purchase of at least two ChatGPT Business seats in one transaction; auto-renews unless canceled.",
+          "amountMinor": 30000,
+          "unit": "usd",
+          "cycle": "calendarYear",
+          "effectiveFrom": "2026-12-25",
+          "sourceURL": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-platinum-credit-card-amex/",
+          "verifiedAt": "2026-12-25",
+          "effectiveFromIsReviewDate": true
+        }
+      ]
+    },
+    {
+      "id": "amex-bonvoy-brilliant",
+      "name": "Marriott Bonvoy Brilliant Amex",
+      "issuer": "American Express",
+      "benefits": [
+        {
+          "id": "dining",
+          "name": "Restaurant dining credit",
+          "description": "Eligible restaurant purchases worldwide; excluded merchant types and gift cards do not qualify.",
+          "amountMinor": 2500,
+          "unit": "usd",
+          "cycle": "monthly",
+          "effectiveFrom": "2026-12-25",
+          "sourceURL": "https://www.americanexpress.com/us/credit-cards/card/marriott-bonvoy-brilliant/",
+          "verifiedAt": "2026-12-25",
+          "effectiveFromIsReviewDate": true
+        },
+        {
+          "id": "free-night",
+          "name": "Annual free night award",
+          "description": "One award after renewal, up to 85,000 Marriott points with possible top-up under Marriott terms. Enter the issued award's exact expiry; account renewal is not issuance.",
+          "amountMinor": 1,
+          "unit": "count",
+          "cycle": "anniversaryYear",
+          "effectiveFrom": "2026-12-25",
+          "sourceURL": "https://www.americanexpress.com/us/credit-cards/card/marriott-bonvoy-brilliant/",
+          "verifiedAt": "2026-12-25",
+          "requiresManualExpiry": true,
+          "effectiveFromIsReviewDate": true
+        }
+      ]
+    },
+    {
+      "id": "amex-hilton-aspire",
+      "name": "Hilton Honors Aspire Amex",
+      "issuer": "American Express",
+      "benefits": [
+        {
+          "id": "resort",
+          "name": "Hilton resort credit",
+          "description": "Eligible direct charges at participating Hilton resorts; advance-purchase and nonrefundable rates excluded. On-property incidentals must be billed to the room and paid with Aspire. Confirm the resort and charge type.",
+          "amountMinor": 20000,
+          "unit": "usd",
+          "cycle": "semiannual",
+          "effectiveFrom": "2026-12-25",
+          "sourceURL": "https://www.americanexpress.com/us/credit-cards/card/hilton-honors-aspire/",
+          "verifiedAt": "2026-12-29",
+          "effectiveFromIsReviewDate": true
+        },
+        {
+          "id": "flight",
+          "name": "Flight credit",
+          "description": "Eligible flights purchased directly with airlines or via Amex Travel.",
+          "amountMinor": 5000,
+          "unit": "usd",
+          "cycle": "quarterly",
+          "effectiveFrom": "2026-12-25",
+          "sourceURL": "https://www.americanexpress.com/us/credit-cards/card/hilton-honors-aspire/",
+          "verifiedAt": "2026-12-25",
+          "effectiveFromIsReviewDate": true
+        },
+        {
+          "id": "clear",
+          "name": "CLEAR+ membership",
+          "description": "Eligible CLEAR+ membership charges; taxes and fees excluded; auto-renews.",
+          "amountMinor": 21900,
+          "unit": "usd",
+          "cycle": "calendarYear",
+          "effectiveFrom": "2026-12-25",
+          "sourceURL": "https://www.americanexpress.com/us/credit-cards/card/hilton-honors-aspire/",
+          "verifiedAt": "2026-12-25",
+          "effectiveFromIsReviewDate": true
+        },
+        {
+          "id": "free-night",
+          "name": "Annual free night reward",
+          "description": "One reward in first membership year and on renewal, subject to issuance. Record actual expiration shown by Hilton.",
+          "amountMinor": 1,
+          "unit": "count",
+          "cycle": "anniversaryYear",
+          "effectiveFrom": "2026-12-25",
+          "sourceURL": "https://www.americanexpress.com/us/credit-cards/card/hilton-honors-aspire/",
+          "verifiedAt": "2026-12-25",
+          "requiresManualExpiry": true,
+          "effectiveFromIsReviewDate": true
+        }
+      ]
+    },
+    {
+      "id": "chase-ihg-premier",
+      "name": "IHG Premier (current terms; verify your effective date)",
+      "issuer": "Chase",
+      "benefits": [
+        {
+          "id": "free-night",
+          "name": "Anniversary free night",
+          "description": "One night certificate with current 50,000 point cap; eligible top-up. Enter issued certificate and actual expiration. Existing cardmembers should verify transition date in their issuer notice.",
+          "amountMinor": 1,
+          "unit": "count",
+          "cycle": "anniversaryYear",
+          "effectiveFrom": "2026-12-25",
+          "sourceURL": "https://creditcards.chase.com/travel-credit-cards/ihg-rewards-club/premier?iCELL=61FY",
+          "verifiedAt": "2026-12-29",
+          "requiresManualExpiry": true,
+          "effectiveFromIsReviewDate": true
+        },
+        {
+          "id": "travelbank",
+          "name": "United TravelBank deposit",
+          "description": "One-time IHG/MileagePlus registration; deposits generally Jan 5 and Jul 5. First-half cash expires July 15; second-half cash expires January 15 next year. Enter actual deposited balance and expiry.",
+          "amountMinor": 2500,
+          "unit": "usd",
+          "cycle": "semiannual",
+          "effectiveFrom": "2026-12-25",
+          "sourceURL": "https://creditcards.chase.com/travel-credit-cards/ihg-rewards-club/premier?iCELL=61FY",
+          "verifiedAt": "2026-12-29",
+          "requiresManualExpiry": true,
+          "effectiveFromIsReviewDate": true
+        },
+        {
+          "id": "food-beverage",
+          "name": "IHG food & beverage voucher",
+          "description": "One voucher in the primary member’s IHG Rewards Wallet per quarter; expires at quarter end. Eligible food and beverage must be billed to the primary member’s room at a participating property. Use once; unused value forfeited. Confirm enhanced terms have started on your account.",
+          "amountMinor": 2500,
+          "unit": "usd",
+          "cycle": "quarterly",
+          "effectiveFrom": "2026-12-25",
+          "sourceURL": "https://creditcards.chase.com/travel-credit-cards/ihg-rewards-club/premier?iCELL=61FY",
+          "verifiedAt": "2026-12-29",
+          "effectiveFromIsReviewDate": true
+        },
+        {
+          "id": "airline",
+          "name": "Flight purchase credit",
+          "description": "One eligible direct airline ticket purchase of at least $250 triggers the $100 statement credit per calendar year through 2027; separate smaller purchases do not combine. Processing delays may shift the credit to the next year. Verify account transition.",
+          "amountMinor": 10000,
+          "unit": "usd",
+          "cycle": "calendarYear",
+          "effectiveFrom": "2026-12-25",
+          "sourceURL": "https://creditcards.chase.com/travel-credit-cards/ihg-rewards-club/premier?iCELL=61FY",
+          "verifiedAt": "2026-12-29",
+          "effectiveUntil": "2027-12-31",
+          "effectiveFromIsReviewDate": true
+        },
+        {
+          "id": "doordash",
+          "name": "DoorDash non-restaurant promo",
+          "description": "Eligible Chase DashPass enrollee who signed up on or after September 1, 2026. Confirm account eligibility.",
+          "amountMinor": 1000,
+          "unit": "usd",
+          "cycle": "monthly",
+          "effectiveFrom": "2026-12-25",
+          "sourceURL": "https://creditcards.chase.com/travel-credit-cards/ihg-rewards-club/premier?iCELL=61FY",
+          "verifiedAt": "2026-12-29",
+          "effectiveUntil": "2027-12-31",
+          "effectiveFromIsReviewDate": true
+        },
+        {
+          "id": "instacart",
+          "name": "Instacart credit",
+          "description": "One purchase of at least $10 from one retailer using the card, with active eligible Instacart+ membership. One offer per household; unused amount forfeited. Confirm activation and eligibility.",
+          "amountMinor": 1000,
+          "unit": "usd",
+          "cycle": "monthly",
+          "effectiveFrom": "2026-12-25",
+          "sourceURL": "https://creditcards.chase.com/travel-credit-cards/ihg-rewards-club/premier?iCELL=61FY",
+          "verifiedAt": "2026-12-29",
+          "effectiveUntil": "2027-12-31",
+          "effectiveFromIsReviewDate": true
+        }
+      ]
+    },
+    {
+      "id": "chase-ihg-premier-legacy",
+      "name": "IHG Premier (legacy terms, before issuer transition)",
+      "issuer": "Chase",
+      "benefits": [
+        {
+          "id": "free-night",
+          "name": "Anniversary free night",
+          "description": "Legacy 40,000-point certificate with top-up permitted; record exact issued award expiration. Choose current variant only after issuer confirms enhanced benefit start.",
+          "amountMinor": 1,
+          "unit": "count",
+          "cycle": "anniversaryYear",
+          "effectiveFrom": "2026-12-25",
+          "sourceURL": "https://creditcards.chase.com/travel-credit-cards/ihg-rewards-club/premier?CID=Chase8&iCELL=61FZ",
+          "verifiedAt": "2026-12-25",
+          "requiresManualExpiry": true,
+          "effectiveFromIsReviewDate": true
+        },
+        {
+          "id": "travelbank",
+          "name": "United TravelBank deposit",
+          "description": "One-time IHG/MileagePlus registration; deposits generally Jan 5 and Jul 5. First-half cash expires July 15; second-half cash expires January 15 next year. Enter actual deposited balance and expiry.",
+          "amountMinor": 2500,
+          "unit": "usd",
+          "cycle": "semiannual",
+          "effectiveFrom": "2026-12-25",
+          "sourceURL": "https://creditcards.chase.com/travel-credit-cards/ihg-rewards-club/premier",
+          "verifiedAt": "2026-12-25",
+          "requiresManualExpiry": true,
+          "effectiveFromIsReviewDate": true
+        }
+      ]
+    },
+    {
+      "id": "chase-united-club",
+      "name": "United Club Card",
+      "issuer": "Chase",
+      "benefits": [
+        {
+          "id": "renowned",
+          "name": "Renowned Hotels & Resorts credit",
+          "description": "Eligible hotel booking prepaid directly through Renowned Hotels & Resorts for United cardmembers using Pay Now. The issuer uses posting date and the statement cycle following the account anniversary; confirm exact boundary.",
+          "amountMinor": 20000,
+          "unit": "usd",
+          "cycle": "anniversaryYear",
+          "effectiveFrom": "2026-12-25",
+          "sourceURL": "https://creditcards.chase.com/travel-credit-cards/united/club-infinite",
+          "verifiedAt": "2026-12-29",
+          "effectiveFromIsReviewDate": true
+        },
+        {
+          "id": "rideshare",
+          "name": "Rideshare credit",
+          "description": "Enroll each calendar year; eligible rideshare charges from the day after enrollment. Issuer uses posting month; delays may shift credits. $12 monthly January–November; $18 December.",
+          "amountMinor": 1200,
+          "unit": "usd",
+          "cycle": "monthly",
+          "effectiveFrom": "2026-12-25",
+          "sourceURL": "https://creditcards.chase.com/travel-credit-cards/united/club-infinite",
+          "verifiedAt": "2026-12-29",
+          "monthAmountsMinor": {
+            "12": 1800
+          },
+          "effectiveFromIsReviewDate": true
+        },
+        {
+          "id": "avis-budget",
+          "name": "Avis/Budget TravelBank earning credit",
+          "description": "Earn $50 TravelBank cash for each of the first two qualifying completed Avis or Budget rentals of at least two days booked through MileagePlus Travel using your MileagePlus number; pay in full with this card, not miles. Posting date determines annual statement-cycle window. Track earning, not redemption.",
+          "amountMinor": 10000,
+          "unit": "usd",
+          "cycle": "anniversaryYear",
+          "effectiveFrom": "2026-12-25",
+          "sourceURL": "https://creditcards.chase.com/travel-credit-cards/united/club-infinite",
+          "verifiedAt": "2026-12-29",
+          "effectiveFromIsReviewDate": true
+        },
+        {
+          "id": "instacart-1",
+          "name": "Instacart credit 1",
+          "description": "Activate qualifying Instacart+ membership. One purchase of at least $10 from one retailer; unused portion forfeited. One credit per order, one offer per household.",
+          "amountMinor": 1000,
+          "unit": "usd",
+          "cycle": "monthly",
+          "effectiveFrom": "2026-12-25",
+          "sourceURL": "https://creditcards.chase.com/travel-credit-cards/united/club-infinite",
+          "verifiedAt": "2026-12-29",
+          "effectiveUntil": "2027-12-31",
+          "effectiveFromIsReviewDate": true
+        },
+        {
+          "id": "instacart-2",
+          "name": "Instacart credit 2",
+          "description": "Second eligible Instacart purchase of at least $10 from one retailer. Active qualifying membership required; one credit per order, one offer per household.",
+          "amountMinor": 1000,
+          "unit": "usd",
+          "cycle": "monthly",
+          "effectiveFrom": "2026-12-25",
+          "sourceURL": "https://creditcards.chase.com/travel-credit-cards/united/club-infinite",
+          "verifiedAt": "2026-12-29",
+          "effectiveUntil": "2027-12-31",
+          "effectiveFromIsReviewDate": true
+        },
+        {
+          "id": "jsx",
+          "name": "JSX credit",
+          "description": "Eligible direct JSX purchases; issuer uses posting date and statement cycle following the account anniversary. Confirm exact annual boundary.",
+          "amountMinor": 20000,
+          "unit": "usd",
+          "cycle": "anniversaryYear",
+          "effectiveFrom": "2026-12-25",
+          "sourceURL": "https://creditcards.chase.com/travel-credit-cards/united/club-infinite",
+          "verifiedAt": "2026-12-29",
+          "effectiveFromIsReviewDate": true
+        }
+      ]
+    },
+    {
+      "id": "capital-one-venture-x",
+      "name": "Capital One Venture X (Personal)",
+      "issuer": "Capital One",
+      "benefits": [
+        {
+          "id": "travel",
+          "name": "Capital One Travel credit",
+          "description": "Eligible purchases through Capital One Travel; expires at next account-opening anniversary. Can use in parts.",
+          "amountMinor": 30000,
+          "unit": "usd",
+          "cycle": "anniversaryYear",
+          "effectiveFrom": "2026-12-25",
+          "sourceURL": "https://www.capitalone.com/credit-cards/venture-x/",
+          "verifiedAt": "2026-12-25",
+          "effectiveFromIsReviewDate": true
+        }
+      ]
+    },
+    {
+      "id": "bilt-palladium-legacy",
+      "name": "Bilt Palladium (opened before 2027; before transition)",
+      "issuer": "Bilt",
+      "benefits": [
+        {
+          "id": "hotel",
+          "name": "Bilt Travel hotel credit",
+          "description": "Qualifying hotel booking of two nights or more through Bilt Travel; apply available credit at booking. On first anniversary on or after Jan 1, 2027 this benefit ends, including unused amount. Verify and switch variant then.",
+          "amountMinor": 20000,
+          "unit": "usd",
+          "cycle": "semiannual",
+          "effectiveFrom": "2026-12-25",
+          "sourceURL": "https://www.bilt.com/terms/bilt-card-offer-terms",
+          "verifiedAt": "2026-12-25",
+          "effectiveFromIsReviewDate": true
+        }
+      ]
+    },
+    {
+      "id": "bilt-palladium-2027",
+      "name": "Bilt Palladium (2027 terms; Bilt Cash only)",
+      "issuer": "Bilt",
+      "benefits": []
+    },
+    {
+      "id": "citi-strata-premier",
+      "name": "Citi Strata Premier",
+      "issuer": "Citi",
+      "benefits": [
+        {
+          "id": "hotel",
+          "name": "Annual hotel discount",
+          "description": "One qualifying hotel booking of $500 or more before taxes/fees through Citi Travel; one use.",
+          "amountMinor": 10000,
+          "unit": "usd",
+          "cycle": "calendarYear",
+          "effectiveFrom": "2026-12-25",
+          "sourceURL": "https://www.citi.com/credit-cards/credit-card-rewards/citi-strata-premier-travel-benefits",
+          "verifiedAt": "2026-12-25",
+          "effectiveFromIsReviewDate": true
+        }
+      ]
+    },
+    {
+      "id": "citi-strata-elite",
+      "name": "Citi Strata Elite",
+      "issuer": "Citi",
+      "benefits": [
+        {
+          "id": "hotel",
+          "name": "Annual hotel benefit",
+          "description": "Eligible Citi Travel hotel booking of two nights or more; confirm single-stay redemption terms.",
+          "amountMinor": 30000,
+          "unit": "usd",
+          "cycle": "calendarYear",
+          "effectiveFrom": "2026-12-25",
+          "sourceURL": "https://www.citi.com/credit-cards/citi-strata-elite-credit-card",
+          "verifiedAt": "2026-12-25",
+          "effectiveFromIsReviewDate": true
+        },
+        {
+          "id": "splurge",
+          "name": "Splurge credit",
+          "description": "Select up to two eligible merchant brands in your Citi account; exclusions apply.",
+          "amountMinor": 20000,
+          "unit": "usd",
+          "cycle": "calendarYear",
+          "effectiveFrom": "2026-12-25",
+          "sourceURL": "https://www.citi.com/credit-cards/citi-strata-elite-credit-card",
+          "verifiedAt": "2026-12-25",
+          "effectiveFromIsReviewDate": true
+        },
+        {
+          "id": "blacklane",
+          "name": "Blacklane credit",
+          "description": "Eligible bookings with Blacklane, up to $100 each half-year.",
+          "amountMinor": 10000,
+          "unit": "usd",
+          "cycle": "semiannual",
+          "effectiveFrom": "2026-12-25",
+          "sourceURL": "https://www.citi.com/credit-cards/citi-strata-elite-credit-card",
+          "verifiedAt": "2026-12-25",
+          "effectiveFromIsReviewDate": true
+        },
+        {
+          "id": "admirals",
+          "name": "Admirals Club passes",
+          "description": "Four passes issued annually; check actual pass expiry and enter it.",
+          "amountMinor": 4,
+          "unit": "count",
+          "cycle": "calendarYear",
+          "effectiveFrom": "2026-12-25",
+          "sourceURL": "https://www.citi.com/credit-cards/citi-strata-elite-credit-card",
+          "verifiedAt": "2026-12-25",
+          "requiresManualExpiry": true,
+          "effectiveFromIsReviewDate": true
+        }
+      ]
+    }
+  ]
+}

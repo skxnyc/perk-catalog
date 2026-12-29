@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 1,
-  "publishedAt": "2026-12-25",
+  "version": 2,
+  "publishedAt": "2026-12-29",
   "cards": [
     {
       "id": "chase-sapphire-reserve",
@@ -39,8 +39,8 @@
           "unit": "usd",
           "cycle": "calendarYear",
           "effectiveFrom": "2026-01-01",
-          "sourceURL": "https://creditcards.chase.com/rewards-credit-cards/sapphire/reserve?trk=article-ssr-frontend-pulse-little-text-block",
-          "verifiedAt": "2026-12-25",
+          "sourceURL": "https://www.chase.com/sapphire-cards/personal/reserve",
+          "verifiedAt": "2026-12-29",
           "effectiveUntil": "2026-12-31"
         },
         {
@@ -167,13 +167,13 @@
         {
           "id": "airline-fee",
           "name": "Airline incidental fees",
-          "description": "Choose an eligible airline first; covers qualifying incidentals, not ordinary airfare.",
+          "description": "Select one qualifying airline. Eligible separately charged incidental fees only, not ordinary airfare. If already selected, change it once each January. The Basic and Additional Cards on one account share the annual cap.",
           "amountMinor": 20000,
           "unit": "usd",
           "cycle": "calendarYear",
           "effectiveFrom": "2026-12-25",
           "sourceURL": "https://www.americanexpress.com/us/credit-cards/card/platinum/",
-          "verifiedAt": "2026-12-25",
+          "verifiedAt": "2026-12-29",
           "effectiveFromIsReviewDate": true
         },
         {
@@ -333,13 +333,13 @@
         {
           "id": "airline-fee",
           "name": "Airline incidental fees",
-          "description": "Choose an eligible airline first; covers qualifying incidentals, not ordinary airfare.",
+          "description": "Select one qualifying airline for both the incidental fee credit and 35% Airline Bonus. Eligible separately charged incidental fees only, not ordinary airfare. Existing selection can change once each January; Additional Cards share the account cap.",
           "amountMinor": 20000,
           "unit": "usd",
           "cycle": "calendarYear",
           "effectiveFrom": "2026-12-25",
           "sourceURL": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-platinum-credit-card-amex/",
-          "verifiedAt": "2026-12-25",
+          "verifiedAt": "2026-12-29",
           "effectiveFromIsReviewDate": true
         },
         {
@@ -369,13 +369,13 @@
         {
           "id": "hilton",
           "name": "Hilton direct purchases credit",
-          "description": "Enroll and wait for confirmation before eligible direct Hilton portfolio purchases; incidentals generally charged to room; gift cards excluded.",
+          "description": "Enroll and wait for confirmation. Eligible purchases directly at Hilton portfolio properties; on-property incidentals must be billed to the room and paid with an eligible Business Platinum Card at checkout. Gift cards excluded.",
           "amountMinor": 5000,
           "unit": "usd",
           "cycle": "quarterly",
           "effectiveFrom": "2026-12-25",
           "sourceURL": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-platinum-credit-card-amex/",
-          "verifiedAt": "2026-12-25",
+          "verifiedAt": "2026-12-29",
           "effectiveFromIsReviewDate": true
         },
         {
@@ -480,13 +480,13 @@
         {
           "id": "resort",
           "name": "Hilton resort credit",
-          "description": "Eligible direct purchases at participating Hilton resorts. Confirm eligible property and charge type before booking.",
+          "description": "Eligible direct charges at participating Hilton resorts; advance-purchase and nonrefundable rates excluded. On-property incidentals must be billed to the room and paid with Aspire. Confirm the resort and charge type.",
           "amountMinor": 20000,
           "unit": "usd",
           "cycle": "semiannual",
           "effectiveFrom": "2026-12-25",
           "sourceURL": "https://www.americanexpress.com/us/credit-cards/card/hilton-honors-aspire/",
-          "verifiedAt": "2026-12-25",
+          "verifiedAt": "2026-12-29",
           "effectiveFromIsReviewDate": true
         },
         {
@@ -541,8 +541,8 @@
           "unit": "count",
           "cycle": "anniversaryYear",
           "effectiveFrom": "2026-12-25",
-          "sourceURL": "https://creditcards.chase.com/travel-credit-cards/ihg-rewards-club/premier",
-          "verifiedAt": "2026-12-25",
+          "sourceURL": "https://creditcards.chase.com/travel-credit-cards/ihg-rewards-club/premier?iCELL=61FY",
+          "verifiedAt": "2026-12-29",
           "requiresManualExpiry": true,
           "effectiveFromIsReviewDate": true
         },
@@ -554,33 +554,33 @@
           "unit": "usd",
           "cycle": "semiannual",
           "effectiveFrom": "2026-12-25",
-          "sourceURL": "https://creditcards.chase.com/travel-credit-cards/ihg-rewards-club/premier",
-          "verifiedAt": "2026-12-25",
+          "sourceURL": "https://creditcards.chase.com/travel-credit-cards/ihg-rewards-club/premier?iCELL=61FY",
+          "verifiedAt": "2026-12-29",
           "requiresManualExpiry": true,
           "effectiveFromIsReviewDate": true
         },
         {
           "id": "food-beverage",
           "name": "IHG food & beverage voucher",
-          "description": "One voucher for eligible charges to room bill at participating IHGs. Single use; remaining amount forfeited. Confirm that enhanced terms have started on your account.",
+          "description": "One voucher in the primary member’s IHG Rewards Wallet per quarter; expires at quarter end. Eligible food and beverage must be billed to the primary member’s room at a participating property. Use once; unused value forfeited. Confirm enhanced terms have started on your account.",
           "amountMinor": 2500,
           "unit": "usd",
           "cycle": "quarterly",
           "effectiveFrom": "2026-12-25",
-          "sourceURL": "https://creditcards.chase.com/travel-credit-cards/ihg-rewards-club/premier",
-          "verifiedAt": "2026-12-25",
+          "sourceURL": "https://creditcards.chase.com/travel-credit-cards/ihg-rewards-club/premier?iCELL=61FY",
+          "verifiedAt": "2026-12-29",
           "effectiveFromIsReviewDate": true
         },
         {
           "id": "airline",
           "name": "Flight purchase credit",
-          "description": "Conditional: make an eligible purchase of at least $250 for flight tickets booked directly with airline; one credit each year.",
+          "description": "One eligible direct airline ticket purchase of at least $250 triggers the $100 statement credit per calendar year through 2027; separate smaller purchases do not combine. Processing delays may shift the credit to the next year. Verify account transition.",
           "amountMinor": 10000,
           "unit": "usd",
           "cycle": "calendarYear",
           "effectiveFrom": "2026-12-25",
-          "sourceURL": "https://creditcards.chase.com/travel-credit-cards/ihg-rewards-club/premier",
-          "verifiedAt": "2026-12-25",
+          "sourceURL": "https://creditcards.chase.com/travel-credit-cards/ihg-rewards-club/premier?iCELL=61FY",
+          "verifiedAt": "2026-12-29",
           "effectiveUntil": "2027-12-31",
           "effectiveFromIsReviewDate": true
         },
@@ -592,21 +592,21 @@
           "unit": "usd",
           "cycle": "monthly",
           "effectiveFrom": "2026-12-25",
-          "sourceURL": "https://creditcards.chase.com/travel-credit-cards/ihg-rewards-club/premier",
-          "verifiedAt": "2026-12-25",
+          "sourceURL": "https://creditcards.chase.com/travel-credit-cards/ihg-rewards-club/premier?iCELL=61FY",
+          "verifiedAt": "2026-12-29",
           "effectiveUntil": "2027-12-31",
           "effectiveFromIsReviewDate": true
         },
         {
           "id": "instacart",
           "name": "Instacart credit",
-          "description": "Eligible Instacart purchase with linked card; confirm activation and restrictions.",
+          "description": "One purchase of at least $10 from one retailer using the card, with active eligible Instacart+ membership. One offer per household; unused amount forfeited. Confirm activation and eligibility.",
           "amountMinor": 1000,
           "unit": "usd",
           "cycle": "monthly",
           "effectiveFrom": "2026-12-25",
-          "sourceURL": "https://creditcards.chase.com/travel-credit-cards/ihg-rewards-club/premier",
-          "verifiedAt": "2026-12-25",
+          "sourceURL": "https://creditcards.chase.com/travel-credit-cards/ihg-rewards-club/premier?iCELL=61FY",
+          "verifiedAt": "2026-12-29",
           "effectiveUntil": "2027-12-31",
           "effectiveFromIsReviewDate": true
         }
@@ -653,25 +653,25 @@
         {
           "id": "renowned",
           "name": "Renowned Hotels & Resorts credit",
-          "description": "Eligible prepaid hotel through Renowned Hotels & Resorts for United cardmembers. Confirm annual statement-cycle boundary.",
+          "description": "Eligible hotel booking prepaid directly through Renowned Hotels & Resorts for United cardmembers using Pay Now. The issuer uses posting date and the statement cycle following the account anniversary; confirm exact boundary.",
           "amountMinor": 20000,
           "unit": "usd",
           "cycle": "anniversaryYear",
           "effectiveFrom": "2026-12-25",
           "sourceURL": "https://creditcards.chase.com/travel-credit-cards/united/club-infinite",
-          "verifiedAt": "2026-12-25",
+          "verifiedAt": "2026-12-29",
           "effectiveFromIsReviewDate": true
         },
         {
           "id": "rideshare",
           "name": "Rideshare credit",
-          "description": "Requires yearly opt-in; eligible rideshare purchases. December allotment $18.",
+          "description": "Enroll each calendar year; eligible rideshare charges from the day after enrollment. Issuer uses posting month; delays may shift credits. $12 monthly January–November; $18 December.",
           "amountMinor": 1200,
           "unit": "usd",
           "cycle": "monthly",
           "effectiveFrom": "2026-12-25",
           "sourceURL": "https://creditcards.chase.com/travel-credit-cards/united/club-infinite",
-          "verifiedAt": "2026-12-25",
+          "verifiedAt": "2026-12-29",
           "monthAmountsMinor": {
             "12": 1800
           },
@@ -680,51 +680,51 @@
         {
           "id": "avis-budget",
           "name": "Avis/Budget TravelBank earning credit",
-          "description": "Conditional: $50 TravelBank cash per qualifying two-day-or-longer rental booked through MileagePlus Travel, first two rentals. Track earning here, not later TravelBank redemption or expiry.",
+          "description": "Earn $50 TravelBank cash for each of the first two qualifying completed Avis or Budget rentals of at least two days booked through MileagePlus Travel using your MileagePlus number; pay in full with this card, not miles. Posting date determines annual statement-cycle window. Track earning, not redemption.",
           "amountMinor": 10000,
           "unit": "usd",
           "cycle": "anniversaryYear",
           "effectiveFrom": "2026-12-25",
           "sourceURL": "https://creditcards.chase.com/travel-credit-cards/united/club-infinite",
-          "verifiedAt": "2026-12-25",
+          "verifiedAt": "2026-12-29",
           "effectiveFromIsReviewDate": true
         },
         {
           "id": "instacart-1",
           "name": "Instacart credit 1",
-          "description": "Activate qualifying Instacart+ membership; one eligible purchase of at least $10. One credit per order; unused portion forfeited.",
+          "description": "Activate qualifying Instacart+ membership. One purchase of at least $10 from one retailer; unused portion forfeited. One credit per order, one offer per household.",
           "amountMinor": 1000,
           "unit": "usd",
           "cycle": "monthly",
           "effectiveFrom": "2026-12-25",
           "sourceURL": "https://creditcards.chase.com/travel-credit-cards/united/club-infinite",
-          "verifiedAt": "2026-12-25",
+          "verifiedAt": "2026-12-29",
           "effectiveUntil": "2027-12-31",
           "effectiveFromIsReviewDate": true
         },
         {
           "id": "instacart-2",
           "name": "Instacart credit 2",
-          "description": "Second eligible Instacart purchase; active qualifying membership required.",
+          "description": "Second eligible Instacart purchase of at least $10 from one retailer. Active qualifying membership required; one credit per order, one offer per household.",
           "amountMinor": 1000,
           "unit": "usd",
           "cycle": "monthly",
           "effectiveFrom": "2026-12-25",
           "sourceURL": "https://creditcards.chase.com/travel-credit-cards/united/club-infinite",
-          "verifiedAt": "2026-12-25",
+          "verifiedAt": "2026-12-29",
           "effectiveUntil": "2027-12-31",
           "effectiveFromIsReviewDate": true
         },
         {
           "id": "jsx",
           "name": "JSX credit",
-          "description": "Qualifying direct JSX flight purchases.",
+          "description": "Eligible direct JSX purchases; issuer uses posting date and statement cycle following the account anniversary. Confirm exact annual boundary.",
           "amountMinor": 20000,
           "unit": "usd",
           "cycle": "anniversaryYear",
           "effectiveFrom": "2026-12-25",
           "sourceURL": "https://creditcards.chase.com/travel-credit-cards/united/club-infinite",
-          "verifiedAt": "2026-12-25",
+          "verifiedAt": "2026-12-29",
           "effectiveFromIsReviewDate": true
         }
       ]
